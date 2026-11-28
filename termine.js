@@ -25,4 +25,6 @@ window.TERMINE=[
   {titel:"PSYCHEDELIC BREATH® – kostenfreies Schnupper-Angebot · Auftakt Portaltage", titel_en:"PSYCHEDELIC BREATH® – Taster session (free) · Kick-off of the Portal Days", datum:"2026-12-10", zeit:"19:00 Uhr", ort:"Online", art:"online", kategorie:"pb", link:"https://www.eventbrite.de/e/schnupper-angebot-aus-dem-kopf-zuruck-in-den-korper-online-registrierung-2004714999529"},
 
   {titel:"PSYCHEDELIC BREATH® – kostenfreies Schnupper-Angebot", titel_en:"PSYCHEDELIC BREATH® – Taster session (free)", datum:"2026-12-14", zeit:"19:00 Uhr", ort:"JOYOGA Studio in 84424 Isen", art:"live", kategorie:"pb", link:"https://www.eventbrite.de/e/schnupper-angebot-aus-dem-kopf-zuruck-in-den-korper-registrierung-2004713770854"},
+
+  {titel:"PSYCHEDELIC BREATH® – kostenfreies Schnupper-Angebot", titel_en:"PSYCHEDELIC BREATH® – Taster session (free)", datum:"2027-01-04", zeit:"19:00 Uhr", ort:"JOYOGA Studio in 84424 Isen", art:"live", kategorie:"pb", link:"https://www.eventbrite.de/e/schnupper-angebot-psychedelic-breath-registrierung-2005567244617"},
 ];
