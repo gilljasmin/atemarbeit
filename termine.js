@@ -27,4 +27,16 @@ window.TERMINE=[
   {titel:"PSYCHEDELIC BREATH® – kostenfreies Schnupper-Angebot", titel_en:"PSYCHEDELIC BREATH® – Taster session (free)", datum:"2026-12-14", zeit:"19:00 Uhr", ort:"JOYOGA Studio in 84424 Isen", art:"live", kategorie:"pb", link:"https://www.eventbrite.de/e/schnupper-angebot-aus-dem-kopf-zuruck-in-den-korper-registrierung-2004713770854"},
 
   {titel:"PSYCHEDELIC BREATH® – kostenfreies Schnupper-Angebot", titel_en:"PSYCHEDELIC BREATH® – Taster session (free)", datum:"2027-01-04", zeit:"19:00 Uhr", ort:"JOYOGA Studio in 84424 Isen", art:"live", kategorie:"pb", link:"https://www.eventbrite.de/e/schnupper-angebot-psychedelic-breath-registrierung-2005567244617"},
+
+  {titel:"PSYCHEDELIC BREATH® – Dynamische Atem- & Bewusstseinsarbeit", titel_en:"PSYCHEDELIC BREATH® – Dynamic Breathwork & Consciousness Work", datum:"2027-01-07", zeit:"19:45 Uhr", ort:"The Brave Space – Nähe Isartor/München", art:"live", kategorie:"pb", link:"https://www.eventbrite.de/e/psychedelic-breath-dynamische-atem-bewusstseinsarbeit-nahe-isartor-registrierung-2005577902495"},
+
+  {titel:"PSYCHEDELIC BREATH® – Dynamische Atem- & Bewusstseinsarbeit", titel_en:"PSYCHEDELIC BREATH® – Dynamic Breathwork & Consciousness Work", datum:"2027-01-21", zeit:"19:45 Uhr", ort:"The Brave Space – Nähe Isartor/München", art:"live", kategorie:"pb", link:"https://www.eventbrite.de/e/psychedelic-breath-dynamische-atem-bewusstseinsarbeit-nahe-isartor-registrierung-2005577902495"},
+
+  {titel:"PSYCHEDELIC BREATH® – Dynamische Atem- & Bewusstseinsarbeit", titel_en:"PSYCHEDELIC BREATH® – Dynamic Breathwork & Consciousness Work", datum:"2027-02-04", zeit:"19:45 Uhr", ort:"The Brave Space – Nähe Isartor/München", art:"live", kategorie:"pb", link:"https://www.eventbrite.de/e/psychedelic-breath-dynamische-atem-bewusstseinsarbeit-nahe-isartor-registrierung-2005577902495"},
+
+  {titel:"PSYCHEDELIC BREATH® – Dynamische Atem- & Bewusstseinsarbeit", titel_en:"PSYCHEDELIC BREATH® – Dynamic Breathwork & Consciousness Work", datum:"2027-02-18", zeit:"19:45 Uhr", ort:"The Brave Space – Nähe Isartor/München", art:"live", kategorie:"pb", link:"https://www.eventbrite.de/e/psychedelic-breath-dynamische-atem-bewusstseinsarbeit-nahe-isartor-registrierung-2005577902495"},
+
+  {titel:"PSYCHEDELIC BREATH® – Dynamische Atem- & Bewusstseinsarbeit", titel_en:"PSYCHEDELIC BREATH® – Dynamic Breathwork & Consciousness Work", datum:"2027-03-04", zeit:"19:45 Uhr", ort:"The Brave Space – Nähe Isartor/München", art:"live", kategorie:"pb", link:"https://www.eventbrite.de/e/psychedelic-breath-dynamische-atem-bewusstseinsarbeit-nahe-isartor-registrierung-2005577902495"},
+
+  {titel:"PSYCHEDELIC BREATH® – Dynamische Atem- & Bewusstseinsarbeit", titel_en:"PSYCHEDELIC BREATH® – Dynamic Breathwork & Consciousness Work", datum:"2027-03-18", zeit:"19:45 Uhr", ort:"The Brave Space – Nähe Isartor/München", art:"live", kategorie:"pb", link:"https://www.eventbrite.de/e/psychedelic-breath-dynamische-atem-bewusstseinsarbeit-nahe-isartor-registrierung-2005577902495"},
 ];
